@@ -67,8 +67,8 @@ modules:
     sources:
       - type: file
         dest-filename: signal-desktop.deb
-        url: https://adishatz.org/signal/signal-desktop_8.36.0-1+droidian0+git20261124173536.cd9fdbb.bellegarde.c_arm64.deb
-        sha512: be39d69f184cde8fa7e61458cfa7642809492dfeb82e0136d0c58f90d603b34ad35231751afe4f3853c178cc50332b0c3c8cff79efa0663ebbffef5332daf2b6
+        url: https://adishatz.org/signal/signal-desktop_8.37.0-1+droidian0+git20261207141729.dbfb3e9.bellegarde.c_arm64.deb
+        sha512: e18e20a4c72b5067a2eaecc1c707adbf94f23b5583e156e67f54215f8bd49517d8bd4aa63eedb8b1e7f2c059920581e691297e8bd4d3004001313f7d495f6b67
         only-arches:
           - aarch64
       - type: file
